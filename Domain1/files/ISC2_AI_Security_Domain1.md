@@ -1,6 +1,6 @@
 # ISC2 AI Security Study Series, Part 1: AI Concepts and Security Fundamentals
 
-Prepared by Peter Mwangi Ngugi · Domain 1 · December 2026
+Prepared for Peter Mwangi Ngugi · Domain 1 · December 2026
 
 ## How to use this series
 
@@ -19,6 +19,23 @@ Study one or two sections per sitting (about 30 minutes). Read the notes, cover 
 ## 1.1 AI concepts and building blocks
 
 **Big picture:** AI ⊃ machine learning (ML) ⊃ deep learning ⊃ generative AI.
+
+# The AI Hierarchy: From Artificial Intelligence to Generative AI
+
+## 1. Big Picture
+
+Artificial Intelligence (AI) is the broadest field, containing Machine Learning (ML), Deep Learning (DL), and Generative AI.
+
+**Conceptual hierarchy:**
+
+```text
+Artificial Intelligence (AI)
+│
+└── Machine Learning (ML)
+    │
+    └── Deep Learning (DL)
+        │
+        └── Generative AI
 
 **Types by capability:** narrow AI does specific tasks (all of today's production systems); general AI would match humans across tasks; superintelligence would exceed them. The last two are hypothetical.
 
