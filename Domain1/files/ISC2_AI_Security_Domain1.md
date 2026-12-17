@@ -1,6 +1,6 @@
 # ISC2 AI Security Study Series, Part 1: AI Concepts and Security Fundamentals
 
-Prepared for Peter Mwangi Ngugi · Domain 1 · December 2026
+Prepared by Peter Mwangi Ngugi · Domain 1 · December 2026
 
 ## How to use this series
 
