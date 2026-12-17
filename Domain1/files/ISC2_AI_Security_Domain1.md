@@ -27,7 +27,7 @@ Study one or two sections per sitting (about 30 minutes). Read the notes, cover 
 Artificial Intelligence (AI) is the broadest field, containing Machine Learning (ML), Deep Learning (DL), and Generative AI.
 
 **Conceptual hierarchy:**
-
+```
 
 Artificial Intelligence (AI)
 │
@@ -36,7 +36,7 @@ Artificial Intelligence (AI)
     └── Deep Learning (DL)
         │
         └── Generative AI
-
+```
 **Types by capability:** narrow AI does specific tasks (all of today's production systems); general AI would match humans across tasks; superintelligence would exceed them. The last two are hypothetical.
 
 **Evolution:** rule-based expert systems → statistical ML → deep learning → transformers and foundation models → agents.
