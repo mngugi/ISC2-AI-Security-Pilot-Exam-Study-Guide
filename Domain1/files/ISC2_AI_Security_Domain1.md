@@ -26,6 +26,7 @@ Study one or two sections per sitting (about 30 minutes). Read the notes, cover 
 
 Artificial Intelligence (AI) is the broadest field, containing Machine Learning (ML), Deep Learning (DL), and Generative AI.
 
+
 **Conceptual hierarchy:**
 ```
 
@@ -37,7 +38,33 @@ Artificial Intelligence (AI)
         │
         └── Generative AI
 ```
-<<<<<<< HEAD
+# The AI Hierarchy
+
+This is the hierarchical relationship between the major areas of artificial intelligence.
+
+## The AI hierarchy
+
+**Artificial Intelligence (AI)**
+The broadest field: machines performing tasks associated with human intelligence.
+
+**Machine Learning (ML)**
+Systems learn patterns from data.
+
+**Deep Learning (DL)**
+Uses multilayer artificial neural networks.
+
+**Generative AI**
+Generates text, images, audio, video and code.
+
+> **Conceptual nesting:** each inner field is a subset of the broader field, although generative AI is not exclusively deep learning.
+
+## 1. Understanding each layer
+
+| Field | What it does | Examples |
+|---|---|---|
+| AI | Simulates intelligent behaviour | Expert systems, robotics |
+| ML | Learns patterns from data | Regression, SVM, Random Forest |
+| Deep Learning | Learns complex representations | CNNs, RNNs, Trans |
 
 # The AI Hierarchy
 
