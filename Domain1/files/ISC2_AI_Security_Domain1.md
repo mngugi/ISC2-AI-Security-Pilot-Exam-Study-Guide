@@ -1,6 +1,6 @@
 # ISC2 AI Security Study Series, Part 1: AI Concepts and Security Fundamentals
 
-Prepared for Peter Mwangi Ngugi · Domain 1 · December 2026
+Prepared by Peter Mwangi Ngugi · Domain 1 · December 2026
 
 ## How to use this series
 
@@ -20,16 +20,14 @@ Study one or two sections per sitting (about 30 minutes). Read the notes, cover 
 
 **Big picture:** AI ⊃ machine learning (ML) ⊃ deep learning ⊃ generative AI.
 
-# The AI Hierarchy: From Artificial Intelligence to Generative AI
+### The AI Hierarchy: From Artificial Intelligence to Generative AI
 
-## 1. Big Picture
+#### 1. Big Picture
 
 Artificial Intelligence (AI) is the broadest field, containing Machine Learning (ML), Deep Learning (DL), and Generative AI.
 
-
 **Conceptual hierarchy:**
-```
-
+```text
 Artificial Intelligence (AI)
 │
 └── Machine Learning (ML)
@@ -38,11 +36,12 @@ Artificial Intelligence (AI)
         │
         └── Generative AI
 ```
-# The AI Hierarchy
+
+### The AI Hierarchy
 
 This is the hierarchical relationship between the major areas of artificial intelligence.
 
-## The AI hierarchy
+#### The AI hierarchy
 
 **Artificial Intelligence (AI)**
 The broadest field: machines performing tasks associated with human intelligence.
@@ -58,44 +57,14 @@ Generates text, images, audio, video and code.
 
 > **Conceptual nesting:** each inner field is a subset of the broader field, although generative AI is not exclusively deep learning.
 
-## 1. Understanding each layer
+#### 1. Understanding each layer
 
 | Field | What it does | Examples |
-|---|---|---|
+| --- | --- | --- |
 | AI | Simulates intelligent behaviour | Expert systems, robotics |
 | ML | Learns patterns from data | Regression, SVM, Random Forest |
 | Deep Learning | Learns complex representations | CNNs, RNNs, Trans |
 
-# The AI Hierarchy
-
-This is the hierarchical relationship between the major areas of artificial intelligence.
-
-## The AI hierarchy
-
-**Artificial Intelligence (AI)**
-The broadest field: machines performing tasks associated with human intelligence.
-
-**Machine Learning (ML)**
-Systems learn patterns from data.
-
-**Deep Learning (DL)**
-Uses multilayer artificial neural networks.
-
-**Generative AI**
-Generates text, images, audio, video and code.
-
-> **Conceptual nesting:** each inner field is a subset of the broader field, although generative AI is not exclusively deep learning.
-
-## 1. Understanding each layer
-
-| Field | What it does | Examples |
-|---|---|---|
-| AI | Simulates intelligent behaviour | Expert systems, robotics |
-| ML | Learns patterns from data | Regression, SVM, Random Forest |
-| Deep Learning | Learns complex representations | CNNs, RNNs, Trans |
-
-=======
->>>>>>> c258d75d2302702fb144f2b283441638ed543e5d
 **Types by capability:** narrow AI does specific tasks (all of today's production systems); general AI would match humans across tasks; superintelligence would exceed them. The last two are hypothetical.
 
 **Evolution:** rule-based expert systems → statistical ML → deep learning → transformers and foundation models → agents.
@@ -299,149 +268,149 @@ Choose one answer for each. Do not go back, as in the real exam.
 
 **Q1.** A team groups unlabelled log events to find unusual ones. Which paradigm is this?
 
-A. Supervised  
-B. Unsupervised  
-C. Reinforcement  
+A. Supervised
+B. Unsupervised
+C. Reinforcement
 D. Evolutionary
 
 **Q2.** Which architecture relates all tokens to each other using self-attention?
 
-A. CNN  
-B. RNN  
-C. Transformer  
+A. CNN
+B. RNN
+C. Transformer
 D. Genetic algorithm
 
 **Q3.** Which hardware is a Google chip built for tensor operations?
 
-A. CPU  
-B. GPU  
-C. TPU  
+A. CPU
+B. GPU
+C. TPU
 D. HBM
 
 **Q4.** An assistant must answer from policies that change weekly. What fits best?
 
-A. RAG  
-B. Full fine-tuning  
-C. LoRA  
+A. RAG
+B. Full fine-tuning
+C. LoRA
 D. Higher temperature
 
 **Q5.** What does LoRA do?
 
-A. Retrains every weight  
-B. Trains small low-rank matrices with the base frozen  
-C. Removes tokens  
+A. Retrains every weight
+B. Trains small low-rank matrices with the base frozen
+C. Removes tokens
 D. Encrypts weights
 
 **Q6.** What is the main risk of persistent agent memory?
 
-A. Slower GPUs  
-B. Smaller context window  
-C. Poisoned entries affecting later sessions  
+A. Slower GPUs
+B. Smaller context window
+C. Poisoned entries affecting later sessions
 D. Loss of tokenisation
 
 **Q7.** In screening where a missed case is very costly, which metric matters most?
 
-A. Recall  
-B. Precision  
-C. BLEU  
+A. Recall
+B. Precision
+C. BLEU
 D. Perplexity
 
 **Q8.** Fraudsters change tactics, so old input-to-answer patterns no longer hold. This is:
 
-A. Model collapse  
-B. Concept drift  
-C. Non-determinism  
+A. Model collapse
+B. Concept drift
+C. Non-determinism
 D. Overfitting
 
 **Q9.** Which most directly causes model collapse?
 
-A. Rate limiting  
-B. Repeated training on AI-generated data  
-C. Human review  
+A. Rate limiting
+B. Repeated training on AI-generated data
+C. Human review
 D. Data masking
 
 **Q10.** Each record matches at least k−1 others on quasi-identifiers. This is:
 
-A. Tokenisation  
-B. Differential privacy  
-C. k-anonymity  
+A. Tokenisation
+B. Differential privacy
+C. k-anonymity
 D. Masking
 
 **Q11.** What best shows that a dataset has not been altered since approval?
 
-A. A cryptographic hash  
-B. A larger sample  
-C. Data labelling  
+A. A cryptographic hash
+B. A larger sample
+C. Data labelling
 D. A system prompt
 
 **Q12.** Which data is unstructured?
 
-A. A database table  
-B. A spreadsheet of prices  
-C. A recorded phone call  
+A. A database table
+B. A spreadsheet of prices
+C. A recorded phone call
 D. A relational index
 
 **Q13.** A web page the model reads contains hidden instructions that it obeys. This is:
 
-A. Model inversion  
-B. Indirect prompt injection  
-C. Model extraction  
+A. Model inversion
+B. Indirect prompt injection
+C. Model extraction
 D. Label flipping
 
 **Q14.** An attacker reconstructs training data from model outputs. This is:
 
-A. Evasion  
-B. Data poisoning  
-C. Model inversion  
+A. Evasion
+B. Data poisoning
+C. Model inversion
 D. Jailbreaking
 
 **Q15.** Which is a knowledge base of adversary tactics and techniques against AI?
 
-A. NIST AI RMF  
-B. MITRE ATLAS  
-C. ISC2 Code of Ethics  
+A. NIST AI RMF
+B. MITRE ATLAS
+C. ISC2 Code of Ethics
 D. k-anonymity
 
 **Q16.** What should happen to LLM output before it reaches a database?
 
-A. It is trusted if the system prompt is strict  
-B. It is validated as untrusted input  
-C. It is run as written  
+A. It is trusted if the system prompt is strict
+B. It is validated as untrusted input
+C. It is run as written
 D. It is only logged
 
 **Q17.** Giving the reason for one particular credit decision is:
 
-A. Explainability  
-B. Isolation  
-C. Availability  
+A. Explainability
+B. Isolation
+C. Availability
 D. Provenance
 
 **Q18.** Which best contains code that an agent executes?
 
-A. A longer prompt  
-B. A sandbox with restricted outbound traffic  
-C. A higher token limit  
+A. A longer prompt
+B. A sandbox with restricted outbound traffic
+C. A higher token limit
 D. Shared admin credentials
 
 **Q19.** Which action most needs human approval?
 
-A. Summarising a threat report  
-B. Enriching an alert  
-C. Disabling an executive's account  
+A. Summarising a threat report
+B. Enriching an alert
+C. Disabling an executive's account
 D. Sorting tickets
 
 **Q20.** A coding assistant suggests a package that does not exist. The main security risk is:
 
-A. An attacker registers that name with malicious code  
-B. The GPU overheats  
-C. The data drifts  
+A. An attacker registers that name with malicious code
+B. The GPU overheats
+C. The data drifts
 D. Recall rises
 
 **Q21.** A key concern for AI used in law enforcement is:
 
-A. False matches and due process  
-B. BLEU score  
-C. Context window pricing  
+A. False matches and due process
+B. BLEU score
+C. Context window pricing
 D. Zero-shot prompting
 
 ## Multiple-choice answers
