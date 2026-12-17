@@ -28,7 +28,7 @@ Artificial Intelligence (AI) is the broadest field, containing Machine Learning 
 
 **Conceptual hierarchy:**
 
-```text
+
 Artificial Intelligence (AI)
 │
 └── Machine Learning (ML)
