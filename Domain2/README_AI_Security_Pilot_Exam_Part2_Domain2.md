@@ -264,154 +264,154 @@ People are a major attack surface: social engineering with deepfakes and AI-writ
 Choose the **best** answer. Answers and explanations follow after the questions.
 
 **Q1.** A company wants a certifiable standard it can be audited against to show it runs a structured management system for AI. Which should it adopt?
-A. NIST AI RMF
-B. ISO/IEC 42001
-C. OWASP Top 10 for LLM Applications
-D. MITRE ATLAS
+- A. NIST AI RMF
+- B. ISO/IEC 42001
+- C. OWASP Top 10 for LLM Applications
+- D. MITRE ATLAS
 
 **Q2.** In the NIST AI RMF, which function is cross-cutting and underpins the other three?
-A. Map
-B. Measure
-C. Manage
-D. Govern
+- A. Map
+- B. Measure
+- C. Manage
+- D. Govern
 
 **Q3.** Under the EU AI Act's risk-based approach, an AI system used for social scoring by public authorities falls into which category?
-A. Minimal risk
-B. Limited risk
-C. High risk
-D. Unacceptable risk
+- A. Minimal risk
+- B. Limited risk
+- C. High risk
+- D. Unacceptable risk
 
 **Q4.** A hiring model is trained without the "gender" column, yet it still selects far fewer women. What is the most likely explanation?
-A. Proxy variables correlated with gender remain in the data
-B. The model is underfitted
-C. Differential privacy was applied
-D. The model has too many layers
+- A. Proxy variables correlated with gender remain in the data
+- B. The model is underfitted
+- C. Differential privacy was applied
+- D. The model has too many layers
 
 **Q5.** A security professional is asked by management to hide a known flaw in an AI system that could harm the public. According to the ISC2 Code of Ethics, which canon takes precedence?
-A. Provide diligent and competent service to principals
-B. Advance and protect the profession
-C. Protect society, the common good, necessary public trust and confidence, and the infrastructure
-D. Act in the best financial interest of the employer
+- A. Provide diligent and competent service to principals
+- B. Advance and protect the profession
+- C. Protect society, the common good, necessary public trust and confidence, and the infrastructure
+- D. Act in the best financial interest of the employer
 
 **Q6.** Which statement about explainability is most accurate?
-A. It is identical to transparency
-B. It means giving understandable reasons for a model's outputs
-C. It always improves model accuracy
-D. It is only needed for unsupervised models
+- A. It is identical to transparency
+- B. It means giving understandable reasons for a model's outputs
+- C. It always improves model accuracy
+- D. It is only needed for unsupervised models
 
 **Q7.** A risk analyst calculates risk by multiplying the probability of a prompt-injection attack by its estimated financial loss. What is this an example of?
-A. Qualitative assessment
-B. Quantitative assessment
-C. Risk transfer
-D. Risk avoidance
+- A. Qualitative assessment
+- B. Quantitative assessment
+- C. Risk transfer
+- D. Risk avoidance
 
 **Q8.** The business buys cyber insurance to cover losses from an AI-related data breach. Which risk treatment is this?
-A. Mitigate
-B. Accept
-C. Transfer
-D. Avoid
+- A. Mitigate
+- B. Accept
+- C. Transfer
+- D. Avoid
 
 **Q9.** After applying controls, a risk remains. What is this called, and who may formally accept it?
-A. Inherent risk; the security team
-B. Residual risk; the authorised risk owner
-C. Residual risk; the vendor
-D. Inherent risk; the auditor
+- A. Inherent risk; the security team
+- B. Residual risk; the authorised risk owner
+- C. Residual risk; the vendor
+- D. Inherent risk; the auditor
 
 **Q10.** Which is the BEST description of risk appetite?
-A. The amount of risk left after controls
-B. The level of risk an organisation is willing to pursue to meet its objectives
-C. A list of all identified threats
-D. The cost of a security control
+- A. The amount of risk left after controls
+- B. The level of risk an organisation is willing to pursue to meet its objectives
+- C. A list of all identified threats
+- D. The cost of a security control
 
 **Q11.** A team plans to process customer data to train a high-risk scoring model. Which assessment should typically be completed BEFORE processing starts?
-A. Penetration test report
-B. Data Protection Impact Assessment (DPIA)
-C. Quarterly vulnerability scan
-D. Business continuity test
+- A. Penetration test report
+- B. Data Protection Impact Assessment (DPIA)
+- C. Quarterly vulnerability scan
+- D. Business continuity test
 
 **Q12.** A dataset has had names replaced with random tokens, but a separate table maps tokens back to names. How should this data be treated?
-A. As anonymous data outside privacy law
-B. As pseudonymised data that is still personal data
-C. As public data
-D. As synthetic data
+- A. As anonymous data outside privacy law
+- B. As pseudonymised data that is still personal data
+- C. As public data
+- D. As synthetic data
 
 **Q13.** An attacker queries a model to work out whether a specific individual's record was in the training set. Which attack is this?
-A. Model inversion
-B. Membership inference
-C. Prompt injection
-D. Evasion
+- A. Model inversion
+- B. Membership inference
+- C. Prompt injection
+- D. Evasion
 
 **Q14.** Employees keep pasting proprietary source code into a free public chatbot. Which combination BEST addresses the risk?
-A. Ban all discussion of AI at work
-B. Approved enterprise AI tools, an acceptable use policy, DLP and training
-C. Rely on employees' judgment
-D. Block only the chatbot's mobile app
+- A. Ban all discussion of AI at work
+- B. Approved enterprise AI tools, an acceptable use policy, DLP and training
+- C. Rely on employees' judgment
+- D. Block only the chatbot's mobile app
 
 **Q15.** Which technique adds calibrated statistical noise so that individual records cannot be reliably identified from model outputs?
-A. Federated learning
-B. Differential privacy
-C. Tokenisation
-D. Hashing
+- A. Federated learning
+- B. Differential privacy
+- C. Tokenisation
+- D. Hashing
 
 **Q16.** Before using a pre-trained model from a public hub, what is the BEST first control?
-A. Deploy it directly to production to test performance
-B. Verify provenance, hashes and licence, scan the file, and test it in a sandbox
-C. Rename the file
-D. Check only the download count
+- A. Deploy it directly to production to test performance
+- B. Verify provenance, hashes and licence, scan the file, and test it in a sandbox
+- C. Rename the file
+- D. Check only the download count
 
 **Q17.** An organisation uses a cloud AI service from a provider that holds ISO 27001 and ISO 42001 certificates. Who remains accountable for how the organisation's customer data is used in the AI application?
-A. The cloud provider only
-B. The organisation
-C. The certification body
-D. The regulator
+- A. The cloud provider only
+- B. The organisation
+- C. The certification body
+- D. The regulator
 
 **Q18.** Which contractual clause lets a customer verify that an AI vendor's controls actually operate as claimed?
-A. Force majeure
-B. Right to audit
-C. Non-compete
-D. Automatic renewal
+- A. Force majeure
+- B. Right to audit
+- C. Non-compete
+- D. Automatic renewal
 
 **Q19.** A loan-approval AI makes final decisions that significantly affect applicants. Which oversight model gives the strongest control, with a person approving each decision before it takes effect?
-A. Human-out-of-the-loop
-B. Human-on-the-loop
-C. Human-in-the-loop
-D. Fully autonomous operation with logging
+- A. Human-out-of-the-loop
+- B. Human-on-the-loop
+- C. Human-in-the-loop
+- D. Fully autonomous operation with logging
 
 **Q20.** Reviewers approve 99.8% of AI recommendations within seconds and never override. Which risk does this MOST suggest?
-A. Data poisoning
-B. Automation bias and rubber-stamping
-C. Model theft
-D. Concept drift
+- A. Data poisoning
+- B. Automation bias and rubber-stamping
+- C. Model theft
+- D. Concept drift
 
 **Q21.** In the Three Lines model, which group provides independent assurance?
-A. Business and engineering teams
-B. Risk and compliance functions
-C. Internal audit
-D. The AI model itself
+- A. Business and engineering teams
+- B. Risk and compliance functions
+- C. Internal audit
+- D. The AI model itself
 
 **Q22.** Which is an OUTCOME metric of a security awareness programme (not just an activity metric)?
-A. Number of training emails sent
-B. Percentage of staff who completed the course
-C. Increase in the rate of staff reporting simulated deepfake phishing
-D. Number of slides in the training deck
+- A. Number of training emails sent
+- B. Percentage of staff who completed the course
+- C. Increase in the rate of staff reporting simulated deepfake phishing
+- D. Number of slides in the training deck
 
 **Q23.** An AI system's training data came from scraping websites with unclear licences. What is the BEST governance response?
-A. Ignore it because the data was public
-B. Document provenance, assess legal risk with counsel, and prefer licensed or opt-in data going forward
-C. Delete the model's logs
-D. Rename the dataset
+- A. Ignore it because the data was public
+- B. Document provenance, assess legal risk with counsel, and prefer licensed or opt-in data going forward
+- C. Delete the model's logs
+- D. Rename the dataset
 
 **Q24.** Which statement about AI governance is TRUE?
-A. It is purely a technical responsibility of the security team
-B. It requires cross-functional roles, policies and decision rights
-C. It ends once the model is deployed
-D. It replaces risk management
+- A. It is purely a technical responsibility of the security team
+- B. It requires cross-functional roles, policies and decision rights
+- C. It ends once the model is deployed
+- D. It replaces risk management
 
 **Q25.** A fairness test shows a model's overall accuracy is 95%, but accuracy for one minority group is 70%. What is the correct conclusion?
-A. The model is fair because overall accuracy is high
-B. The model needs subgroup analysis and mitigation before deployment
-C. Fairness is not measurable
-D. Only the minority group's data should be deleted
+- A. The model is fair because overall accuracy is high
+- B. The model needs subgroup analysis and mitigation before deployment
+- C. Fairness is not measurable
+- D. Only the minority group's data should be deleted
 
 ---
 
