@@ -267,151 +267,130 @@ Memory hook: OWASP lists **risks**, NIST manages **risk**, ATLAS maps **attacker
 Choose one answer for each. Do not go back, as in the real exam.
 
 **Q1.** A team groups unlabelled log events to find unusual ones. Which paradigm is this?
-
-A. Supervised
-B. Unsupervised
-C. Reinforcement
-D. Evolutionary
+- A. Supervised
+- B. Unsupervised
+- C. Reinforcement
+- D. Evolutionary
 
 **Q2.** Which architecture relates all tokens to each other using self-attention?
-
-A. CNN
-B. RNN
-C. Transformer
-D. Genetic algorithm
+- A. CNN
+- B. RNN
+- C. Transformer
+- D. Genetic algorithm
 
 **Q3.** Which hardware is a Google chip built for tensor operations?
-
-A. CPU
-B. GPU
-C. TPU
-D. HBM
+- A. CPU
+- B. GPU
+- C. TPU
+- D. HBM
 
 **Q4.** An assistant must answer from policies that change weekly. What fits best?
-
-A. RAG
-B. Full fine-tuning
-C. LoRA
-D. Higher temperature
+- A. RAG
+- B. Full fine-tuning
+- C. LoRA
+- D. Higher temperature
 
 **Q5.** What does LoRA do?
-
-A. Retrains every weight
-B. Trains small low-rank matrices with the base frozen
-C. Removes tokens
-D. Encrypts weights
+- A. Retrains every weight
+- B. Trains small low-rank matrices with the base frozen
+- C. Removes tokens
+- D. Encrypts weights
 
 **Q6.** What is the main risk of persistent agent memory?
-
-A. Slower GPUs
-B. Smaller context window
-C. Poisoned entries affecting later sessions
-D. Loss of tokenisation
+- A. Slower GPUs
+- B. Smaller context window
+- C. Poisoned entries affecting later sessions
+- D. Loss of tokenisation
 
 **Q7.** In screening where a missed case is very costly, which metric matters most?
-
-A. Recall
-B. Precision
-C. BLEU
-D. Perplexity
+- A. Recall
+- B. Precision
+- C. BLEU
+- D. Perplexity
 
 **Q8.** Fraudsters change tactics, so old input-to-answer patterns no longer hold. This is:
-
-A. Model collapse
-B. Concept drift
-C. Non-determinism
-D. Overfitting
+- A. Model collapse
+- B. Concept drift
+- C. Non-determinism
+- D. Overfitting
 
 **Q9.** Which most directly causes model collapse?
-
-A. Rate limiting
-B. Repeated training on AI-generated data
-C. Human review
-D. Data masking
+- A. Rate limiting
+- B. Repeated training on AI-generated data
+- C. Human review
+- D. Data masking
 
 **Q10.** Each record matches at least k−1 others on quasi-identifiers. This is:
-
-A. Tokenisation
-B. Differential privacy
-C. k-anonymity
-D. Masking
+- A. Tokenisation
+- B. Differential privacy
+- C. k-anonymity
+- D. Masking
 
 **Q11.** What best shows that a dataset has not been altered since approval?
-
-A. A cryptographic hash
-B. A larger sample
-C. Data labelling
-D. A system prompt
+- A. A cryptographic hash
+- B. A larger sample
+- C. Data labelling
+- D. A system prompt
 
 **Q12.** Which data is unstructured?
-
-A. A database table
-B. A spreadsheet of prices
-C. A recorded phone call
-D. A relational index
+- A. A database table
+- B. A spreadsheet of prices
+- C. A recorded phone call
+- D. A relational index
 
 **Q13.** A web page the model reads contains hidden instructions that it obeys. This is:
-
-A. Model inversion
-B. Indirect prompt injection
-C. Model extraction
-D. Label flipping
+- A. Model inversion
+- B. Indirect prompt injection
+- C. Model extraction
+- D. Label flipping
 
 **Q14.** An attacker reconstructs training data from model outputs. This is:
-
-A. Evasion
-B. Data poisoning
-C. Model inversion
-D. Jailbreaking
+- A. Evasion
+- B. Data poisoning
+- C. Model inversion
+- D. Jailbreaking
 
 **Q15.** Which is a knowledge base of adversary tactics and techniques against AI?
-
-A. NIST AI RMF
-B. MITRE ATLAS
-C. ISC2 Code of Ethics
-D. k-anonymity
+- A. NIST AI RMF
+- B. MITRE ATLAS
+- C. ISC2 Code of Ethics
+- D. k-anonymity
 
 **Q16.** What should happen to LLM output before it reaches a database?
-
-A. It is trusted if the system prompt is strict
-B. It is validated as untrusted input
-C. It is run as written
-D. It is only logged
+- A. It is trusted if the system prompt is strict
+- B. It is validated as untrusted input
+- C. It is run as written
+- D. It is only logged
 
 **Q17.** Giving the reason for one particular credit decision is:
-
-A. Explainability
-B. Isolation
-C. Availability
-D. Provenance
+- A. Explainability
+- B. Isolation
+- C. Availability
+- D. Provenance
 
 **Q18.** Which best contains code that an agent executes?
-
-A. A longer prompt
-B. A sandbox with restricted outbound traffic
-C. A higher token limit
-D. Shared admin credentials
+- A. A longer prompt
+- B. A sandbox with restricted outbound traffic
+- C. A higher token limit
+- D. Shared admin credentials
 
 **Q19.** Which action most needs human approval?
-
-A. Summarising a threat report
-B. Enriching an alert
-C. Disabling an executive's account
-D. Sorting tickets
+- A. Summarising a threat report
+- B. Enriching an alert
+- C. Disabling an executive's account
+- D. Sorting tickets
 
 **Q20.** A coding assistant suggests a package that does not exist. The main security risk is:
-
-A. An attacker registers that name with malicious code
-B. The GPU overheats
-C. The data drifts
-D. Recall rises
+- A. An attacker registers that name with malicious code
+- B. The GPU overheats
+- C. The data drifts
+- D. Recall rises
 
 **Q21.** A key concern for AI used in law enforcement is:
-
-A. False matches and due process
-B. BLEU score
-C. Context window pricing
-D. Zero-shot prompting
+- A. False matches and due process
+- B. BLEU score
+- C. Context window pricing
+- D. Zero-shot prompting
 
 ## Multiple-choice answers
 
